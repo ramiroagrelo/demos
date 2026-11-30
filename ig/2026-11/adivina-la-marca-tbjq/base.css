@@ -1,0 +1,20 @@
+/* Adiviná la marca · familia "Color pleno": cada lámina es un color a sangre. Anton + DM Sans + Fraunces cursiva + Caveat. */
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:DM;font-weight:500;src:url(fonts/dm-sans-latin-500-normal.woff2)}
+@font-face{font-family:DM;font-weight:700;src:url(fonts/dm-sans-latin-700-normal.woff2)}
+@font-face{font-family:Fraunces;font-weight:900;font-style:italic;src:url(fonts/fraunces-latin-900-italic.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(../../plantilla/fonts/caveat-latin-700-normal.woff2)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{font-family:DM;font-weight:500;color:#141414;position:relative;background:#F4EEE2}
+.A{font-family:Anton;text-transform:uppercase;font-weight:400;line-height:.98}
+.top{position:absolute;top:56px;left:70px;right:70px;display:flex;justify-content:space-between;font-weight:700;font-size:23px;letter-spacing:5px;z-index:5}
+.foot{position:absolute;left:0;right:0;bottom:0;height:104px;background:#141414;color:#F4EEE2;display:flex;justify-content:space-between;align-items:center;padding:0 70px;font-size:27px;font-weight:700;z-index:9}
+.foot .who{display:flex;align-items:center;gap:14px}.foot img{width:40px}
+.foot .sw{letter-spacing:4px;font-size:22px}
+.hand{font-family:Caveat;font-weight:700;line-height:1}
+.grain{position:absolute;inset:0;z-index:8;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+@keyframes show{to{opacity:1}}
+@keyframes hide{to{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.3) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
