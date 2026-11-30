@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="noche.css"><style>
+h1{font-size:86px;top:215px}
+.step{position:absolute;left:80px;top:150px}
+.lead{position:absolute;left:80px;right:80px;top:432px;font-size:32px}
+.pg{position:absolute;left:80px;width:420px;top:540px;height:560px;padding:0;overflow:hidden}
+.pg .bar{position:absolute;left:0;right:0;top:0;height:54px;background:#16233A;border-bottom:2px solid #22314C;z-index:2;display:flex;align-items:center;padding:0 22px;font-size:19px;color:#8D99AE;font-weight:700;border-radius:28px 28px 0 0}
+.pg .sc{position:absolute;left:28px;right:28px;top:78px;animation:scroll 2.4s cubic-bezier(.5,0,.3,1) 0.8s forwards}
+@keyframes scroll{to{transform:translateY(-362px)}}
+.pg .tt{font-size:34px;font-weight:800;line-height:1.08;margin-bottom:18px}
+.pg .ln{height:14px;border-radius:7px;background:#22314C;margin-bottom:14px}
+.pg .bx{height:96px;border-radius:16px;background:#16233A;border:1.5px solid #22314C;margin:20px 0}
+.pg .q{font-family:Caveat;font-weight:700;color:#38E0A0;font-size:36px;margin:26px 0 8px}
+.pg .bt{background:#38E0A0;color:#070D1A;font-weight:800;font-size:26px;text-align:center;border-radius:40px;padding:20px;animation:press .5s ease-in-out 4.0s}
+@keyframes press{50%{transform:scale(.93);box-shadow:0 0 70px rgba(56,224,160,.7)}}
+.tap{position:absolute;left:250px;top:446px;width:64px;height:64px;border-radius:50%;border:5px solid #fff;opacity:0;z-index:3;animation:tap .9s ease-out 3.75s forwards}
+@keyframes tap{0%{opacity:0;transform:scale(1.6)}30%{opacity:1;transform:scale(.8)}60%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+.arr{position:absolute;left:500px;top:780px;width:60px;height:4px;background:#22314C}
+.arr b{position:absolute;inset:0;background:#38E0A0;transform:scaleX(0);transform-origin:0 50%;animation:gx .5s ease-out 4.5s forwards}
+@keyframes gx{to{transform:scaleX(1)}}
+.cal{position:absolute;left:560px;right:80px;top:540px;height:560px;padding:24px 22px;animation:lit .4s ease-out 5.0s forwards}
+@keyframes lit{to{border-color:#38E0A0;box-shadow:0 0 60px rgba(56,224,160,.2)}}
+.cal .hh{font-size:21px;font-weight:800;letter-spacing:3px;color:#8D99AE;margin-bottom:16px}
+.cal .g{display:flex;flex-direction:column;gap:12px}
+.d{display:grid;grid-template-columns:64px 1fr 1.9fr 1fr;gap:8px;align-items:center}
+.d b{font-size:19px;font-weight:800;color:#8D99AE;letter-spacing:1px}
+.d i{height:66px;border-radius:12px;background:#16233A;border:1.5px solid #22314C;position:relative;overflow:hidden}
+.d i.hit:before{content:"";position:absolute;inset:0;background:#38E0A0;transform:scaleX(0);transform-origin:0 50%;animation:gx .5s ease-out 5.2s forwards}
+.d u{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-decoration:none;font-style:normal;font-size:21px;font-weight:800;color:#070D1A;opacity:0;animation:show .3s linear 5.6s forwards;white-space:nowrap}
+.cal .okl{margin-top:20px;font-size:26px;font-weight:800;color:#38E0A0;opacity:0;animation:fade .4s ease-out 6.1s forwards}
+.cal .e{position:absolute;right:22px;top:26px}
+</style></head><body>
+<div class="top"><div>newaves<span class="dot">.</span></div><div class="c">07 / 9</div></div>
+
+<span class="step">PASO 04 · LA AGENDA</span>
+<h1>La llamada se<br>ofrece <span class="g">al final.</span></h1>
+<div class="lead">No en el primer mensaje. <b>Después de ayudar.</b></div>
+<div class="pg card">
+ <div class="bar">tusitio.com/menu</div>
+ <div class="sc">
+  <div class="tt">Menú de la semana</div>
+  <div class="ln"></div><div class="ln" style="width:82%"></div><div class="ln" style="width:64%"></div>
+  <div class="bx"></div>
+  <div class="ln"></div><div class="ln" style="width:74%"></div>
+  <div class="bx"></div>
+  <div class="ln" style="width:88%"></div><div class="ln" style="width:58%"></div>
+  <div class="bx"></div>
+  <div class="ln"></div><div class="ln" style="width:70%"></div>
+  <div class="q">¿lo armamos para vos?</div>
+  <div class="bt">Agendar una llamada →</div>
+ </div>
+ <div class="tap"></div>
+</div>
+<div class="arr"><b></b></div>
+<div class="cal card">
+ <div class="hh">TU AGENDA</div><div class="e ej">ejemplo</div>
+ <div class="g"><div class="d"><b>LUN</b><i></i><i class=""></i><i></i></div><div class="d"><b>MAR</b><i></i><i class=""></i><i></i></div><div class="d"><b>MIÉ</b><i></i><i class=""></i><i></i></div><div class="d"><b>JUE</b><i></i><i class="hit"><u>10:00 · Caro</u></i><i></i></div><div class="d"><b>VIE</b><i></i><i class=""></i><i></i></div></div>
+ <div class="okl">✓ Llamada agendada</div>
+</div>
+<div class="track"><i style="width:800px"></i><div class="ns"><div class="nd on">COMENTARIO</div><div class="nd on">MENSAJE</div><div class="nd on">RECURSO</div><div class="nd now">AGENDA</div></div></div>
+
+<div class="foot"><div class="who"><img src="../../plantilla/newaves-isotipo-blanco.svg">@somosnewaves</div><div class="sw">DESLIZÁ →</div></div>
+</body></html>

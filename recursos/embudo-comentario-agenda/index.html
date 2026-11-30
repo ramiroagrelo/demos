@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del comentario a la agenda · newaves</title>
+<meta name="description" content="El mapa de newaves para convertir comentarios en llamadas: los 4 pasos, los mensajes para copiar y el prompt para armar tu recurso con IA.">
+<meta property="og:title" content="Del comentario a la agenda: el mapa de los 4 pasos">
+<meta property="og:description" content="Los 4 pasos, los mensajes para copiar y el prompt para armar tu recurso con IA.">
+<meta property="og:image" content="https://demos.somosnewaves.com/ig/2026-11/embudo-comentario-agenda-kvwd/cuadro-final-01.jpg">
+<style>
+@font-face{font-family:Figtree;font-weight:500;src:url(../../ig/plantilla/fonts/figtree-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:700;src:url(../../ig/plantilla/fonts/figtree-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:800;src:url(../../ig/plantilla/fonts/figtree-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Caveat;font-weight:700;src:url(../../ig/plantilla/fonts/caveat-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--bg:#070D1A;--card:#111B2D;--line:#22314C;--ink:#fff;--soft:#AEB8C8;--mute:#7C889E;--g:#38E0A0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);background-image:radial-gradient(80% 40% at 50% 0%,#0F1C33 0%,transparent 70%);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-weight:500;line-height:1.6;font-size:18px}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 0;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:22px}
+header a{color:var(--ink);text-decoration:none}
+.dot{color:var(--g)}
+.hero{padding:64px 0 32px}
+.tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:3px;color:var(--bg);background:var(--g);border-radius:30px;padding:6px 14px}
+h1{font-size:clamp(38px,8vw,64px);line-height:1.02;letter-spacing:-1.5px;font-weight:800;margin:20px 0 18px}
+h1 span,.g{color:var(--g)}
+.lead{font-size:20px;color:var(--soft);max-width:620px}
+.lead b{color:var(--ink)}
+.hand{font-family:Caveat;font-weight:700;color:var(--g);font-size:28px;line-height:1.1}
+nav.toc{margin:28px 0 8px;display:flex;flex-wrap:wrap;gap:10px}
+nav.toc a{font-size:15px;font-weight:700;color:var(--ink);text-decoration:none;border:1.5px solid var(--line);border-radius:30px;padding:8px 14px}
+nav.toc a:hover{border-color:var(--g)}
+section{padding:44px 0 8px;border-top:1px solid #16223A;margin-top:36px}
+.n{font-size:14px;font-weight:800;letter-spacing:3px;color:var(--g)}
+h2{font-size:clamp(28px,5.5vw,40px);line-height:1.1;letter-spacing:-.8px;margin:8px 0 14px;font-weight:800}
+h3{font-size:20px;margin:28px 0 8px;font-weight:800}
+p{margin:0 0 14px;color:var(--soft)}
+p b,li b{color:var(--ink)}
+ul,ol{color:var(--soft);padding-left:22px;margin:0 0 14px}
+li{margin:6px 0}
+.prompt{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:20px;margin:18px 0 10px;overflow:hidden}
+.prompt .bar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1.5px solid var(--line);font-size:14px;font-weight:700;color:var(--mute);gap:12px}
+.prompt pre{margin:0;padding:18px 18px 20px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;line-height:1.65;color:#DDE4EF}
+.prompt pre em{font-style:normal;color:var(--g)}
+button.copy{font:inherit;font-size:14px;font-weight:800;border:0;border-radius:20px;padding:7px 14px;background:var(--g);color:var(--bg);cursor:pointer;flex:none}
+button.copy.ok{background:#fff}
+.tip{border-left:4px solid var(--g);padding:4px 0 4px 16px;margin:18px 0;color:var(--soft)}
+.tip b{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
+.box h4{margin:0 0 6px;font-size:17px}
+.box p{margin:0;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chips span{font-size:15px;font-weight:700;border:1.5px solid var(--line);border-radius:30px;padding:6px 12px;color:#DDE4EF}
+.check li{list-style:none;position:relative;padding-left:30px}
+.check{padding-left:0}
+.check li:before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--g)}
+.check li:after{content:"";position:absolute;left:6px;top:9px;width:5px;height:9px;border:solid var(--bg);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.cta{margin:56px 0 30px;padding:34px 26px;border-radius:26px;background:linear-gradient(160deg,#13243A,#0C1628);border:1.5px solid var(--g);text-align:center}
+.cta h2{margin-top:4px}
+.cta p{max-width:520px;margin:0 auto 22px}
+.btn{display:inline-block;background:var(--g);color:var(--bg);font-weight:800;font-size:19px;text-decoration:none;border-radius:40px;padding:16px 30px;box-shadow:0 0 50px rgba(56,224,160,.3)}
+.btn:hover{transform:translateY(-1px)}
+footer{padding:20px 0 48px;color:var(--mute);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--soft)}
+kbd{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:#16233A;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:#fff}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}body{font-size:17px}.prompt pre{font-size:14px}}
+
+
+.map{margin:22px 0;display:grid;gap:0}
+.stp{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 auto;width:100%}
+.stp:nth-child(3){width:92%}.stp:nth-child(5){width:84%}.stp:nth-child(7){width:76%;border-color:var(--g);background:linear-gradient(160deg,#13243A,#0C1628)}
+.stp b{display:block;color:#fff;font-size:18px}.stp small{font-size:13px;font-weight:800;letter-spacing:3px;color:var(--g)}
+.stp span{color:var(--soft);font-size:16px}
+.pipe{width:3px;height:22px;background:var(--g);margin:0 auto;opacity:.6}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:2px;color:var(--mute)}td{color:var(--soft)}td b{color:#fff}
+.no{color:#F07A7A;font-weight:800}.si{color:var(--g);font-weight:800}
+.small{font-size:14px;color:var(--mute)}
+@media (max-width:560px){.stp:nth-child(n){width:100%}}
+</style>
+</head>
+<body>
+<div class="w">
+<header><a href="https://somosnewaves.com">newaves<span class="dot">.</span></a><span style="font-size:15px;color:var(--mute);font-weight:700">@somosnewaves</span></header>
+
+<div class="hero">
+  <span class="tag">MAPA GRATIS</span>
+  <h1>Del comentario a la agenda.<br><span>El mapa de los 4 pasos.</span></h1>
+  <p class="lead">Un comentario solo es un numerito. Con estos 4 pasos se vuelve una conversación, y algunas conversaciones se vuelven llamadas. Es el mismo camino que armamos en cada carrusel de newaves. <b>Y sí: llegaste acá recorriéndolo.</b></p>
+  <p class="hand">copiá los mensajes, cambiá lo que está en verde y usalo hoy ↓</p>
+  <nav class="toc">
+    <a href="#mapa">El mapa</a><a href="#p1">1 · Comentario</a><a href="#p2">2 · Mensaje</a><a href="#p3">3 · Recurso</a><a href="#p4">4 · Agenda</a><a href="#medir">Cómo medirlo</a><a href="#checklist">Checklist</a>
+  </nav>
+</div>
+
+<section id="mapa">
+  <div class="n">LA IDEA</div>
+  <h2>Cuatro pasos, <span class="g">una sola dirección</span></h2>
+  <p>Cada paso tiene un único trabajo: llevar a la persona al siguiente. Si un paso intenta hacer dos cosas (enseñar y vender, por ejemplo), el camino se corta ahí.</p>
+  <div class="map">
+    <div class="stp"><small>1 · COMENTARIO</small><b>Una palabra a cambio de algo concreto</b><span>Trabajo: que levante la mano.</span></div><div class="pipe"></div>
+    <div class="stp"><small>2 · MENSAJE</small><b>Le llega lo prometido, rápido y sin vueltas</b><span>Trabajo: cumplir y abrir la charla.</span></div><div class="pipe"></div>
+    <div class="stp"><small>3 · RECURSO</small><b>Una página que resuelve una sola cosa</b><span>Trabajo: ayudar de verdad, hoy.</span></div><div class="pipe"></div>
+    <div class="stp"><small>4 · AGENDA</small><b>Un botón al final, para el que quiere más</b><span>Trabajo: invitar a hablar.</span></div>
+  </div>
+  <p class="tip"><b>No todos llegan al final, y está bien.</b> El que se queda en el paso 3 se llevó algo útil y se acuerda de vos. El que llega al 4 ya sabe cómo trabajás antes de la llamada.</p>
+</section>
+
+<section id="p1">
+  <div class="n">PASO 1</div>
+  <h2>El comentario: <span class="g">una palabra, una promesa</span></h2>
+  <p>La gente no comenta porque sí. Comenta cuando sabe exactamente qué recibe. La fórmula:</p>
+  <div class="prompt"><div class="bar"><span>La fórmula del pedido</span><button class="copy">Copiar</button></div><pre>Comentá <em>[PALABRA]</em> y te mando <em>[qué es, con nombre propio]</em> por mensaje.</pre></div>
+  <table>
+    <tr><th>ASÍ NO</th><th>ASÍ SÍ (ejemplos)</th></tr>
+    <tr><td><span class="no">Comentá INFO</span><br>¿Info de qué?</td><td><span class="si">Comentá MENÚ</span> y te mando el menú de la semana con la lista de compras.</td></tr>
+    <tr><td><span class="no">Comentá YO y te cuento más</span><br>No promete nada.</td><td><span class="si">Comentá RUTINA</span> y te mando la rutina de 20 minutos para hacer en casa.</td></tr>
+    <tr><td><span class="no">Comentá 🔥 si te sirvió</span><br>Junta fueguitos, no conversaciones.</td><td><span class="si">Comentá PLANILLA</span> y te mando la planilla para ordenar tus gastos del mes.</td></tr>
+  </table>
+  <h3>Cómo elegir la palabra</h3>
+  <ul>
+    <li><b>Una sola palabra, corta y fácil de escribir.</b> Que se pueda escribir con el pulgar.</li>
+    <li><b>Que nombre lo que se recibe</b> (MENÚ, PLANILLA, MAPA), no un estado de ánimo (QUIERO, YO).</li>
+    <li><b>Una palabra por publicación.</b> Si usás la misma en dos posts, no sabés cuál funcionó.</li>
+    <li><b>La prueba:</b> si no podés nombrar lo que mandás, todavía no tenés recurso. Armalo primero (paso 3) y publicá después.</li>
+  </ul>
+</section>
+
+<section id="p2">
+  <div class="n">PASO 2</div>
+  <h2>El mensaje: <span class="g">en minutos, no mañana</span></h2>
+  <p>El que comentó tiene ganas ahora. Son tres mensajes distintos, cada uno con su momento. Copialos y cambiá lo que está en verde.</p>
+  <h3>A · La respuesta pública (abajo de su comentario)</h3>
+  <div class="prompt"><div class="bar"><span>Respuesta al comentario</span><button class="copy">Copiar</button></div><pre>¡Listo, <em>[nombre]</em>! Te lo acabo de mandar por mensaje 🙌</pre></div>
+  <p class="small">Variá el texto cada vez. Veinte respuestas iguales seguidas parecen un robot (y a Instagram tampoco le gustan).</p>
+  <h3>B · El mensaje privado</h3>
+  <div class="prompt"><div class="bar"><span>Mensaje privado</span><button class="copy">Copiar</button></div><pre>¡Hola <em>[nombre]</em>! Acá va <em>[el recurso, con su nombre]</em> 👇\n<em>[link]</em>\n\nEstá pensado para <em>[qué resuelve, en una línea]</em>. Cualquier duda, escribime por acá.</pre></div>
+  <p class="tip"><b>Sin vender nada en este mensaje.</b> Prometiste un recurso: mandás el recurso. La invitación a hablar va al final de la página, no acá.</p>
+  <h3>C · El seguimiento (a los 2 o 3 días, una sola vez)</h3>
+  <div class="prompt"><div class="bar"><span>Seguimiento</span><button class="copy">Copiar</button></div><pre>¡Hola <em>[nombre]</em>! ¿Pudiste mirar <em>[el recurso]</em>? Si te trabaste en algún paso, contame en cuál y te doy una mano.</pre></div>
+  <p>Es una pregunta, no un recordatorio de venta. Si no contesta, no se insiste.</p>
+  <h3>¿A mano o automático?</h3>
+  <div class="grid2">
+    <div class="box"><h4>Pocos comentarios: a mano</h4><p>Tenés los tres mensajes guardados como respuestas rápidas y los personalizás con el nombre. Es lo que hacemos hoy en newaves.</p></div>
+    <div class="box"><h4>Muchos: una app autorizada</h4><p>Herramientas como ManyChat, que trabajan con permiso de Meta, mandan el privado solas cuando alguien comenta la palabra. Evitá las apps que te piden la contraseña de Instagram.</p></div>
+  </div>
+</section>
+
+<section id="p3">
+  <div class="n">PASO 3</div>
+  <h2>El recurso: <span class="g">que resuelva una sola cosa</span></h2>
+  <p>No hace falta un PDF de 40 páginas. Hace falta una página que la persona pueda usar hoy. Esta misma página es un ejemplo. La estructura que usamos:</p>
+  <ol>
+    <li><b>El problema, en dos líneas.</b> Con las palabras que usa tu cliente.</li>
+    <li><b>Los pasos.</b> De 3 a 5, cada uno con qué hacer y un ejemplo.</li>
+    <li><b>Algo para copiar.</b> Una plantilla, un mensaje, una lista, un prompt.</li>
+    <li><b>Un checklist corto</b> para saber si quedó bien.</li>
+    <li><b>Un botón al final</b> (paso 4).</li>
+  </ol>
+  <h3>El prompt para armarlo con IA</h3>
+  <p>Sirve en Claude, ChatGPT o Gemini. Pegale tus notas tal como salen: audios transcriptos, mensajes que les mandás siempre a tus clientes, apuntes sueltos.</p>
+  <div class="prompt"><div class="bar"><span>Prompt: armar el recurso</span><button class="copy">Copiar</button></div><pre>Quiero armar un recurso gratis para mandarle por mensaje a la gente que comenta mis publicaciones.\n\nMi negocio: <em>[qué hacés y para quién]</em>\nEl problema puntual que resuelve este recurso: <em>[uno solo]</em>\nMis notas (desordenadas, usalas como fuente y no inventes nada que no esté acá):\n<em>[pegá tus notas]</em>\n\nArmame una página corta, que se lea en 5 minutos desde el celular, con esta estructura:\n1. Título que nombre el resultado, no el tema.\n2. El problema en dos líneas, con palabras simples.\n3. De 3 a 5 pasos. Cada paso: qué hacer + un ejemplo concreto.\n4. Algo para copiar y usar tal cual (plantilla, mensaje o lista).\n5. Un checklist de 5 puntos.\n6. Un cierre de dos líneas que invite a agendar una llamada, sin presión.\n\nEscribí como hablo yo: <em>[pegá 2 o 3 mensajes tuyos reales]</em>. Frases cortas, sin palabras de vendedor. Si te falta un dato, preguntame antes de inventarlo.</pre></div>
+  <p class="tip"><b>La IA arma. Lo que sabés, lo ponés vos.</b> Leelo entero antes de mandarlo: sacá lo que suene genérico y sumá ese detalle que solo conoce alguien que hace tu trabajo todos los días.</p>
+  <h3>Dónde publicarlo</h3>
+  <p>Donde te quede cómodo y se abra bien desde el celular: una página de tu web, un documento compartido con link público o una página de Notion. Lo que importa es que abra rápido y que no pida registrarse.</p>
+</section>
+
+<section id="p4">
+  <div class="n">PASO 4</div>
+  <h2>La agenda: <span class="g">la llamada se ofrece al final</span></h2>
+  <p>La invitación va después de ayudar, no antes. Al final del recurso, un solo botón y dos líneas que digan para quién es la llamada y qué se lleva.</p>
+  <div class="prompt"><div class="bar"><span>Texto para el cierre del recurso</span><button class="copy">Copiar</button></div><pre>¿Querés que lo armemos para tu caso?\nEn <em>[20]</em> minutos miramos <em>[qué miran]</em> y te llevás <em>[qué se lleva, aunque no contrate]</em>.\n<em>[Botón: Agendar una llamada]</em></pre></div>
+  <ul>
+    <li><b>Un solo botón.</b> No WhatsApp + mail + formulario + redes.</li>
+    <li><b>Que abra un calendario con horarios</b> (Google Calendar, Calendly o el que uses). Ir y venir con "¿cuándo podés?" enfría todo.</li>
+    <li><b>Decí cuánto dura y qué se lleva.</b> "Una llamada" a secas suena a venta. "20 minutos y te llevás 3 cambios para hacer" suena a ayuda.</li>
+  </ul>
+</section>
+
+<section id="medir">
+  <div class="n">CADA SEMANA</div>
+  <h2>Cómo saber <span class="g">dónde se corta</span></h2>
+  <p>Anotá cuatro números por publicación. No hace falta ninguna app: una nota en el celular alcanza.</p>
+  <table>
+    <tr><th>QUÉ ANOTÁS</th><th>SI ESTÁ BAJO, REVISÁ…</th></tr>
+    <tr><td><b>Comentarios con la palabra</b></td><td>La portada y la promesa. ¿Se entiende qué reciben?</td></tr>
+    <tr><td><b>Mensajes enviados</b></td><td>Tu tiempo de respuesta. ¿Contestaste el mismo día?</td></tr>
+    <tr><td><b>Respuestas al mensaje</b></td><td>El recurso. ¿Resuelve lo que prometiste o es relleno?</td></tr>
+    <tr><td><b>Llamadas agendadas</b></td><td>El cierre. ¿Hay un solo botón y dice qué se llevan?</td></tr>
+  </table>
+  <p>Arreglá un paso por vez, empezando por el de más arriba que esté flojo. Si nadie comenta, no tiene sentido retocar el botón.</p>
+</section>
+
+<section id="checklist">
+  <div class="n">ANTES DE PUBLICAR</div>
+  <h2>Checklist <span class="g">de 8 puntos</span></h2>
+  <ul class="check">
+    <li>¿El recurso ya existe y el link abre bien desde el celular?</li>
+    <li>¿La palabra es una sola, corta y nombra lo que se recibe?</li>
+    <li>¿El pedido dice qué mandás, con nombre propio?</li>
+    <li>¿Tenés los tres mensajes guardados como respuestas rápidas?</li>
+    <li>¿El mensaje privado solo entrega el recurso, sin vender?</li>
+    <li>¿El recurso resuelve una sola cosa y se lee en 5 minutos?</li>
+    <li>¿Hay un solo botón al final, que abre un calendario?</li>
+    <li>¿Vas a poder contestar los comentarios el mismo día?</li>
+  </ul>
+</section>
+
+<div class="cta">
+  <p class="hand" style="margin:0 0 6px">este es el paso 4 😉</p>
+  <h2>¿Armamos <span class="g">tu embudo</span> juntos?</h2>
+  <p>En 20 minutos miramos tu perfil y tus últimos posts, y te decimos qué recurso armaríamos primero y con qué palabra. Te lo llevás aunque después lo hagas por tu cuenta.</p>
+  <a class="btn" href="https://calendar.app.google/PRsR7PGPaVDokrSQ8" target="_blank" rel="noopener">Agendar una llamada →</a>
+</div>
+
+<footer><span>newaves<span class="dot">.</span> · Córdoba, Argentina</span><a href="https://www.instagram.com/somosnewaves/">@somosnewaves</a></footer>
+</div>
+<script>
+function fallback(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+function copiar(t,b,lab){var done=function(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent=lab;b.classList.remove('ok')},1800)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback(t);done()})}else{fallback(t);done()}}
+document.querySelectorAll('.prompt button.copy').forEach(function(b){b.addEventListener('click',function(){copiar(b.closest('.prompt').querySelector('pre').innerText,b,'Copiar')})});
+</script>
+</body>
+</html>
