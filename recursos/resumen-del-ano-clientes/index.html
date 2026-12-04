@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El resumen del año de tus clientes · newaves</title>
+<meta name="description" content="Plantilla para armarle a cada cliente su resumen del año: qué datos usar según tu rubro, la tarjeta para editar y el mensaje para mandarla.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;800&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#F2D0B8;--tinta:#16130F;--azul:#1E3AFF;--claro:#FAE9DC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font-family:"Libre Franklin",system-ui,sans-serif;font-size:18px;line-height:1.5;font-variant-numeric:lining-nums}
+main{max-width:760px;margin:0 auto;padding:0 20px 80px}
+.mast{border-top:6px solid var(--tinta);border-bottom:2px solid var(--tinta);margin-top:24px;padding:10px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.mast b{font-family:"Playfair Display",Georgia,serif;font-size:20px;letter-spacing:0;text-transform:none}
+.k{display:inline-block;background:var(--azul);color:var(--papel);font-weight:800;font-size:13px;letter-spacing:.12em;padding:6px 12px;margin:44px 0 14px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:900;letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(44px,9vw,76px)}
+h1 i,h2 i{color:var(--azul)}
+h2{font-size:clamp(32px,6vw,46px)}
+h3{font-size:24px;margin:26px 0 8px;letter-spacing:-.01em}
+p{margin-top:14px}
+.lead{font-size:21px}
+.f{font-size:14px;opacity:.8}
+a{color:var(--azul)}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+th,td{text-align:left;padding:12px 10px 12px 0;border-bottom:2px solid var(--tinta);vertical-align:top}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+td:first-child{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:19px;width:30%}
+ul{margin:14px 0 0 22px}li{margin-top:8px}
+.box{background:var(--claro);border:2px solid var(--tinta);padding:20px;margin-top:18px}
+.no li::marker{content:"✕  ";color:#C2261A;font-weight:800}
+.si li::marker{content:"✓  ";color:var(--azul);font-weight:800}
+.arm{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px;align-items:start}
+@media(max-width:680px){.arm{grid-template-columns:1fr}table{font-size:13px}td:first-child{font-size:15px}th,td{padding-right:8px;overflow-wrap:anywhere}th{font-size:10px;letter-spacing:.04em}}
+label{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+input[type=text]{width:100%;font:inherit;font-size:16px;padding:9px 10px;border:2px solid var(--tinta);background:#fff;margin-top:4px;border-radius:0}
+.par{display:grid;grid-template-columns:38% 1fr;gap:8px}
+.cols{display:flex;gap:8px;margin-top:6px}
+.cols button{width:38px;height:38px;border-radius:50%;border:3px solid var(--tinta);cursor:pointer}
+canvas{width:100%;height:auto;display:block;border-radius:14px;box-shadow:8px 9px 0 var(--tinta)}
+.btn{display:inline-block;font:inherit;font-weight:800;font-size:17px;background:var(--tinta);color:var(--papel);border:0;padding:14px 22px;margin-top:18px;cursor:pointer;text-decoration:none}
+.btn.az{background:var(--azul)}
+.msg{position:relative;background:#fff;border:2px solid var(--tinta);padding:18px 18px 56px;margin-top:14px;white-space:pre-line}
+.msg button{position:absolute;right:12px;bottom:12px;font:inherit;font-size:13px;font-weight:800;background:var(--tinta);color:var(--papel);border:0;padding:8px 14px;cursor:pointer}
+.fin{background:var(--azul);color:var(--papel);padding:34px 26px;margin-top:60px;box-shadow:10px 12px 0 var(--tinta)}
+.fin h2{color:var(--papel)}
+.fin .btn{background:var(--papel);color:var(--tinta);font-size:19px;padding:16px 26px}
+footer{margin-top:50px;font-size:14px;border-top:2px solid var(--tinta);padding-top:14px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><span>Recurso</span><b>newaves</b><span>Diciembre 2026</span></div>
+
+<div class="k">LA PLANTILLA</div>
+<h1>El resumen del año de <i>tus</i> clientes.</h1>
+<p class="lead">Cada diciembre Spotify le arma a cada usuario su Wrapped, y la gente lo comparte sola. En 2025 lo compartieron unas 500 millones de veces en las primeras 24 horas. No porque hable de Spotify: porque habla de cada uno.</p>
+<p>Vos tenés datos parecidos de tus clientes. Acá está todo para armar tu versión en una tarde: qué datos usar, la tarjeta y el mensaje.</p>
+<p class="f">Fuente del dato: Spotify, publicado por <a href="https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day">TechCrunch</a> y <a href="https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase">Music Business Worldwide</a> (diciembre de 2025).</p>
+
+<div class="k">PASO 1</div>
+<h2>Elegí 3 datos por cliente.</h2>
+<p>Un número, una costumbre y un momento. Con eso alcanza. Buscalos en tu agenda de turnos, tu sistema de ventas, tu planilla o el chat de WhatsApp con ese cliente.</p>
+<table>
+<tr><th>Rubro</th><th>El número</th><th>La costumbre</th><th>El momento</th></tr>
+<tr><td>Peluquería o barbería</td><td>Veces que vino</td><td>Su día y su horario</td><td>El cambio más grande del año</td></tr>
+<tr><td>Gimnasio o estudio</td><td>Clases que hizo</td><td>Su clase favorita</td><td>Su racha más larga sin faltar</td></tr>
+<tr><td>Cafetería o restaurante</td><td>Visitas o pedidos</td><td>Lo que pide siempre</td><td>El día que probó algo nuevo</td></tr>
+<tr><td>Tienda o e-commerce</td><td>Pedidos del año</td><td>Su producto más repetido</td><td>Su primera compra</td></tr>
+<tr><td>Contador o abogado</td><td>Trámites resueltos</td><td>Cómo prefiere que le avises</td><td>El problema más difícil que cerraron</td></tr>
+<tr><td>Agencia o freelance</td><td>Piezas o proyectos entregados</td><td>El formato que más pidió</td><td>El trabajo que mejor salió</td></tr>
+<tr><td>Coach, psicólogo o consultor</td><td>Sesiones (solo el número)</td><td>Su día de sesión</td><td>Desde cuándo trabajan juntos</td></tr>
+<tr><td>Profe o academia</td><td>Clases tomadas</td><td>El tema que más le gustó</td><td>Lo primero que le salió solo</td></tr>
+<tr><td>Veterinaria o peluquería canina</td><td>Visitas de la mascota</td><td>El nombre de la mascota</td><td>Su cumpleaños o su primera visita</td></tr>
+<tr><td>Taller, técnico u oficio</td><td>Arreglos o visitas</td><td>Lo que siempre revisan</td><td>El arreglo que lo salvó</td></tr>
+</table>
+<p><b>¿No tenés nada anotado?</b> Usá lo que sí sabés: desde qué mes es cliente, qué fue lo primero que te compró y algo que te acordás de esa persona. Y desde enero, anotá.</p>
+
+<h3>Qué datos no van</h3>
+<div class="box"><ul class="no">
+<li>Cuánta plata gastó. Nadie quiere ver eso, y menos compartirlo.</li>
+<li>Nada de salud, peso, deudas ni temas legales. En esos rubros, usá solo fechas y cantidad de encuentros.</li>
+<li>Faltas, atrasos o cualquier cosa que suene a reproche.</li>
+<li>Datos que el cliente no sabe que tenés.</li>
+</ul></div>
+<div class="box"><ul class="si">
+<li>Datos que lo hagan quedar bien: constante, fiel, el primero, de los que más vinieron.</li>
+<li>Números reales. Si no lo tenés exacto, no lo inventes: poné "más de 20" o cambiá el dato.</li>
+<li>Siempre por mensaje privado. Si lo quiere mostrar, lo sube esa persona.</li>
+</ul></div>
+
+<div class="k">PASO 2</div>
+<h2>Armá la tarjeta.</h2>
+<p>Completá los campos y descargá la imagen. Una por cliente. Los datos no salen de tu navegador.</p>
+<div class="arm">
+<div>
+<label>Tu negocio<input type="text" id="neg" value="Café Lunes" maxlength="24"></label>
+<label>Nombre del cliente<input type="text" id="nom" value="Sofi" maxlength="16"></label>
+<label>Dato 1 (grande · qué es)</label><div class="par"><input type="text" id="a1" value="87" maxlength="8"><input type="text" id="b1" value="cafés con nosotros" maxlength="26"></div>
+<label>Dato 2</label><div class="par"><input type="text" id="a2" value="Flat white" maxlength="12"><input type="text" id="b2" value="tu pedido de siempre" maxlength="26"></div>
+<label>Dato 3</label><div class="par"><input type="text" id="a3" value="Los martes" maxlength="12"><input type="text" id="b3" value="tu día" maxlength="26"></div>
+<label>Frase final<input type="text" id="fin" value="Sos de las 10 personas que más vinieron. Gracias." maxlength="70"></label>
+<label>Color</label>
+<div class="cols" id="cols"></div>
+<button class="btn" id="desc">Descargar la tarjeta</button>
+<p class="f">Los datos que ves cargados son de ejemplo (café y clienta inventados).</p>
+</div>
+<canvas id="cv" width="1080" height="1350"></canvas>
+</div>
+<p><b>¿Tenés muchos clientes?</b> No hace falta hacerla para todos. Empezá por los 20 que más vinieron o los que están con vos hace más tiempo. Es una tarde.</p>
+
+<div class="k">PASO 3</div>
+<h2>Mandala. <i>Sin vender nada.</i></h2>
+<p>Por WhatsApp, entre el 15 y el 30 de diciembre, de a una y con el nombre. Mandá primero el texto y después la imagen. Elegí el mensaje que suene a vos:</p>
+<div class="msg">Hola [nombre]! Antes de que termine el año te armé algo: tu 2026 con nosotros. Gracias por elegirnos todo el año.<button>Copiar</button></div>
+<div class="msg">[Nombre], me puse a mirar el año y me encontré con esto. [Dato 1]. No lo podía dejar pasar. Gracias en serio.<button>Copiar</button></div>
+<div class="msg">Hola [nombre], te lo mando sin ningún motivo más que agradecerte: este fue tu año en [negocio]. Nos vemos en enero!<button>Copiar</button></div>
+<h3>3 reglas para que funcione</h3>
+<ul>
+<li><b>Sin promoción pegada.</b> Ni descuento, ni "aprovechá", ni link. Si le sumás una venta, deja de ser un regalo.</li>
+<li><b>No pidas que la comparta.</b> Si le gustó, la sube sola. Si la sube y te etiqueta, respondele y compartila vos también.</li>
+<li><b>Contestá lo que te respondan.</b> Muchas veces de ese "ay, gracias!" sale la charla del próximo trabajo. Dejá que la arranque el cliente.</li>
+</ul>
+<h3>Para el año que viene</h3>
+<p>Armá una planilla con 5 columnas: cliente, fecha, qué compró o qué servicio fue, una nota personal y si te recomendó a alguien. Dos minutos por día. En diciembre de 2027 el resumen se arma solo.</p>
+
+<div class="fin">
+<h2>¿Querés que tus clientes hablen de vos todo el año?</h2>
+<p>En newaves armamos la marca y el contenido de dueños de negocio para que traigan clientes. Agendá una llamada y vemos tu caso.</p>
+<a class="btn" href="https://calendar.app.google/PRsR7PGPaVDokrSQ8">Agendar una llamada</a>
+</div>
+<footer><span>newaves · Córdoba, Argentina</span><a href="https://www.instagram.com/somosnewaves/">@somosnewaves</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), cv=$('cv'), x=cv.getContext('2d');
+const PAL=[['#1E3AFF','#F2D0B8'],['#16130F','#F2D0B8'],['#C2261A','#FFF1E3'],['#0F5C3A','#F4E9C9'],['#F4C20D','#16130F'],['#FFFFFF','#16130F']];
+let col=PAL[0];
+const SER='"Playfair Display",Georgia,serif', SAN='"Libre Franklin",Arial,sans-serif';
+function fit(t,font,size,max){do{x.font=font.replace('SZ',size)}while(x.measureText(t).width>max&&(size-=4)>20);return size}
+function wrap(t,max){const w=t.split(' ');let l='',o=[];for(const p of w){const n=l?l+' '+p:p;if(x.measureText(n).width>max&&l){o.push(l);l=p}else l=n}if(l)o.push(l);return o}
+function draw(){
+  const [bg,fg]=col,M=96,W=1080-2*M;
+  x.fillStyle=bg;x.fillRect(0,0,1080,1350);x.fillStyle=fg;x.strokeStyle=fg;x.textBaseline='alphabetic';
+  x.font='800 34px '+SAN;try{x.letterSpacing='5px'}catch(e){}
+  x.fillText(('TU 2026 EN '+$('neg').value).toUpperCase(),M,150);try{x.letterSpacing='0px'}catch(e){}
+  let s=fit($('nom').value+',','italic 900 SZpx '+SER,190,W);x.fillText($('nom').value+',',M,360);
+  let y=420;
+  [[1,150],[2,84],[3,84]].forEach(([i,sz])=>{
+    x.globalAlpha=.55;x.fillRect(M,y,W,3);x.globalAlpha=1;
+    const a=$('a'+i).value,b=$('b'+i).value;
+    const z=fit(a,'900 SZpx '+SER,sz,W);y+=z+26;x.fillText(a,M,y);
+    x.font='500 42px '+SAN;y+=56;x.fillText(b,M,y);y+=36;
+  });
+  x.globalAlpha=.55;x.fillRect(M,y,W,3);x.globalAlpha=1;
+  x.font='800 40px '+SAN;wrap($('fin').value,W).slice(0,3).forEach((l,k)=>x.fillText(l,M,y+70+k*54));
+}
+PAL.forEach((p,i)=>{const b=document.createElement('button');b.style.background=p[0];b.setAttribute('aria-label','Color '+(i+1));b.onclick=()=>{col=p;draw()};$('cols').appendChild(b)});
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',draw));
+$('desc').onclick=()=>{const a=document.createElement('a');a.download='resumen-'+($('nom').value||'cliente').toLowerCase().replace(/[^a-z0-9áéíóúñ]+/g,'-')+'.png';a.href=cv.toDataURL('image/png');a.click()};
+document.querySelectorAll('.msg button').forEach(b=>b.onclick=()=>{const t=b.parentNode.firstChild.textContent.trim();navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)})});
+draw();(document.fonts&&document.fonts.ready||Promise.resolve()).then(draw);
+</script>
+</body>
+</html>
