@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La prueba de los 5 segundos para tu web · newaves</title>
+<meta name="description" content="Las 4 preguntas que tu web tiene que contestar en 5 segundos, con ejemplos de así no y así sí para 8 rubros, la frase de arriba para completar y la hoja para anotar.">
+<meta property="og:title" content="La prueba de los 5 segundos para tu web">
+<meta property="og:description" content="4 preguntas, 8 rubros de ejemplo, la frase de arriba y la hoja para anotar.">
+<meta property="og:image" content="https://demos.somosnewaves.com/ig/2026-12/web-5-segundos-rkfd/cuadro-final-01.jpg">
+<style>
+@font-face{font-family:SG;font-weight:700;src:url(../../ig/2026-12/web-5-segundos-rkfd/fuentes/space-grotesk-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:NR;font-style:italic;font-weight:500;src:url(../../ig/2026-12/web-5-segundos-rkfd/fuentes/newsreader-latin-500-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:500;src:url(../../ig/plantilla/fonts/figtree-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:800;src:url(../../ig/plantilla/fonts/figtree-latin-800-normal.woff2) format("woff2");font-display:swap}
+:root{--bg:#111112;--card:#1C1C1E;--ink:#F5F3EE;--soft:#A9A7A1;--y:#FFD400;--line:#34343A}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.55}
+.w{max-width:720px;margin:0 auto;padding:0 20px 80px}
+header{padding:24px 0;font-weight:800;font-size:20px}header a{color:var(--ink);text-decoration:none}
+.it{font-family:NR,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(22px,5vw,28px);color:var(--ink);margin:24px 0 0}
+h1{font-family:SG,system-ui,sans-serif;font-size:clamp(40px,10vw,70px);line-height:.98;letter-spacing:-.04em;margin:8px 0 22px}
+h1 span,h2 span{color:var(--y)}
+h2{font-family:SG,system-ui,sans-serif;font-size:clamp(28px,6.5vw,40px);line-height:1.05;letter-spacing:-.03em;margin:60px 0 14px}
+.lead{font-size:20px;color:var(--soft)}.lead b,p b,li b{color:var(--ink)}
+p,li{color:var(--soft)}
+ol.st{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.st li{counter-increment:s;background:var(--card);border-radius:16px;padding:16px 18px 16px 66px;margin:10px 0;position:relative}
+ol.st li:before{content:counter(s);position:absolute;left:16px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--y);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.four div{background:var(--card);border-radius:16px;padding:16px}
+.four b{display:block;font-family:SG;font-size:22px;letter-spacing:-.02em;color:var(--ink);line-height:1.1;margin-bottom:6px}
+.four small{color:var(--soft);font-size:16px;line-height:1.35;display:block}
+details{border:1.5px solid var(--line);border-radius:18px;padding:2px 16px;margin:10px 0;background:var(--card)}
+summary{font-weight:800;font-size:19px;padding:14px 0;cursor:pointer;color:var(--ink)}
+.q{border-top:1px solid var(--line);padding:14px 0}
+.qn{font-family:SG;font-size:18px;color:var(--y);margin-bottom:8px}
+.no,.si{padding:10px 12px;border-radius:12px;margin:6px 0;line-height:1.35}
+.no{background:#0E0E0F;color:var(--soft);text-decoration:line-through;text-decoration-color:#77756F}
+.si{background:#2A2710;color:var(--ink)}
+.no b,.si b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-bottom:2px}
+.no b{color:#77756F;display:inline-block;width:100%;text-decoration:none}.si b{color:var(--y)}
+.fr{background:var(--y);color:#111;border-radius:18px;padding:20px;font-family:SG;font-size:clamp(22px,5.4vw,30px);line-height:1.2;letter-spacing:-.02em}
+.fr input{font:inherit;border:0;border-bottom:3px solid #111;background:transparent;color:#111;width:100%;margin:4px 0 12px;padding:2px 0;outline:0}
+.fr input::placeholder{color:#7A6600}
+.out{background:var(--card);border-radius:16px;padding:16px;margin-top:10px;color:var(--ink);font-weight:800;font-size:20px;line-height:1.3;min-height:60px}
+.btn{font:inherit;font-weight:800;font-size:15px;background:var(--ink);color:#111;border:0;border-radius:30px;padding:10px 18px;cursor:pointer;margin-top:10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{padding:10px 6px;text-align:center;border-bottom:1px solid var(--line);font-size:14px;line-height:1.15}
+th{color:var(--y);font-weight:800}td:first-child,th:first-child{text-align:left;padding-left:12px}
+.nm{font:inherit;font-size:13px;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);width:100%;max-width:130px;outline:0}
+input[type=checkbox]{width:26px;height:26px;accent-color:#FFD400}
+.res{margin-top:12px;color:var(--ink);font-weight:800}
+.cta{background:var(--y);color:#111;border-radius:24px;padding:28px 22px;margin-top:64px;text-align:center}
+.cta h2{margin:0 0 8px;color:#111}.cta p{color:#3A3000;margin:0 0 18px}
+.cta a{display:inline-block;background:#111;color:#fff;font-weight:800;font-size:19px;text-decoration:none;padding:16px 28px;border-radius:40px}
+footer{margin-top:40px;color:#77756F;font-size:15px;text-align:center}footer a{color:var(--soft)}
+@media print{body{background:#fff;color:#000}.cta,header,.btn{display:none}details{break-inside:avoid}}
+</style></head><body><div class="w">
+<header><a href="https://somosnewaves.com">newaves</a></header>
+<p class="it">Tu web no tiene que ser linda.</p>
+<h1>La prueba de los <span>5 segundos.</span></h1>
+<p class="lead">El que entra a tu web no la lee: <b>la mira</b>. Y en esa mirada busca cuatro cosas. Si no las encuentra, vuelve atrás y le escribe a otro. Acá tenés la prueba para saber cuál te falta, y cómo se arregla.</p>
+
+<h2>Cómo se hace <span>(10 minutos)</span></h2>
+<ol class="st">
+<li><b>Abrí tu web en el celular.</b> No en la compu: casi todos te van a ver desde el celu, parados y con una mano.</li>
+<li><b>Mostrásela 5 segundos a alguien que no te conoce.</b> No sirve tu socio ni tu mamá: ya saben qué vendés. Contá hasta cinco y dala vuelta.</li>
+<li><b>Preguntale las 4.</b> Sin ayudar, sin explicar, sin «bueno, pero abajo dice».</li>
+<li><b>Repetilo con 3 personas.</b> Lo que ninguna supo contestar es lo primero que hay que arreglar.</li>
+</ol>
+
+<h2>Las <span>4 preguntas</span></h2>
+<div class="four">
+<div><b>1. ¿Qué hacés?</b><small>Una frase que entienda alguien de otro rubro. Si hay que pensarlo, no está claro.</small></div>
+<div><b>2. ¿Es para mí?</b><small>Para quién sí y para quién no. Si es para todos, no es para nadie.</small></div>
+<div><b>3. ¿Cómo se compra?</b><small>El paso que sigue, a la vista. Si hay que adivinarlo, no hay paso.</small></div>
+<div><b>4. ¿Cómo te escribo?</b><small>Un botón en la primera pantalla. El timbre va en la puerta.</small></div>
+</div>
+
+<h2>Así no y así sí, <span>en 8 rubros</span></h2>
+<p>Son ejemplos inventados para que veas la diferencia. Buscá el rubro más parecido al tuyo y copiá la forma, no las palabras.</p>
+<details open><summary>Instalador de aires acondicionados</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Soluciones integrales en climatización.</div><div class="si"><b>Así sí</b>Instalamos aires acondicionados en Córdoba.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para hogares, comercios, empresas e industrias.</div><div class="si"><b>Así sí</b>Para casas y departamentos de Córdoba capital.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Contactanos para más información.</div><div class="si"><b>Así sí</b>1. Pedís el presupuesto. 2. Vamos a medir. 3. Lo instalamos esa semana.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Formulario de 7 campos al final de la página.</div><div class="si"><b>Así sí</b>Botón «Escribinos por WhatsApp» en la primera pantalla.</div></div></details><details><summary>Nutricionista</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Acompañándote en tu camino hacia el bienestar.</div><div class="si"><b>Así sí</b>Plan de alimentación para bajar de peso sin dejar las pastas.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para todas las personas que quieran sentirse mejor.</div><div class="si"><b>Así sí</b>Para mujeres de más de 40 que ya probaron tres dietas.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Conocé mis servicios.</div><div class="si"><b>Así sí</b>Primera consulta de 50 minutos, online o en el consultorio. El turno se reserva con seña.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Un mail escrito en letra chica en el pie.</div><div class="si"><b>Así sí</b>Botón «Reservar turno» arriba y en cada sección.</div></div></details><details><summary>Estudio contable</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Excelencia y compromiso desde hace años.</div><div class="si"><b>Así sí</b>Llevamos los impuestos de monotributistas y pymes de Córdoba.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para empresas de todos los tamaños.</div><div class="si"><b>Así sí</b>Para negocios de 1 a 20 empleados que no quieren pensar en vencimientos.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Solicite una entrevista.</div><div class="si"><b>Así sí</b>Abono mensual fijo. Primero una llamada de 20 minutos y te decimos qué plan te toca.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Teléfono fijo de la oficina, de 9 a 13.</div><div class="si"><b>Así sí</b>Botón «Agendar la llamada» con el calendario a la vista.</div></div></details><details><summary>Barbería o peluquería</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Estilo y pasión en cada detalle.</div><div class="si"><b>Así sí</b>Barbería en Nueva Córdoba. Corte y barba, con turno.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para vos.</div><div class="si"><b>Así sí</b>Para el que no quiere esperar: entrás a la hora que reservaste.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Seguinos en redes.</div><div class="si"><b>Así sí</b>Elegís el servicio, elegís el horario, listo. Los precios están a la vista.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Solo la dirección.</div><div class="si"><b>Así sí</b>Botón «Sacar turno» + mapa + horarios arriba.</div></div></details><details><summary>Inmobiliaria</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Tu lugar en el mundo.</div><div class="si"><b>Así sí</b>Alquileres y ventas en zona norte de Córdoba.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para quienes buscan su hogar.</div><div class="si"><b>Así sí</b>Para dueños que quieren alquilar sin ocuparse de nada.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Consultá nuestras propiedades.</div><div class="si"><b>Así sí</b>Tasamos gratis en 48 horas. Publicamos. Te mostramos solo interesados con garantía.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>«Dejanos tus datos y te llamamos».</div><div class="si"><b>Así sí</b>Botón «Pedir la tasación» + WhatsApp directo de quien atiende.</div></div></details><details><summary>Coach, consultor o mentor</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Potenciá tu mejor versión.</div><div class="si"><b>Así sí</b>Te ayudo a ordenar tu agenda y tu equipo en 8 semanas.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para líderes y emprendedores.</div><div class="si"><b>Así sí</b>Para dueños de agencias de 3 a 10 personas que trabajan los domingos.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Trabajemos juntos.</div><div class="si"><b>Así sí</b>Una llamada gratis de 30 minutos. Si te sirve, arrancamos el lunes siguiente.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Link a 5 redes sociales.</div><div class="si"><b>Así sí</b>Un solo botón: «Agendá la llamada».</div></div></details><details><summary>Tienda online</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Bienvenidos a nuestra tienda.</div><div class="si"><b>Así sí</b>Ropa de trabajo para gastronomía. Envíos a todo el país.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Moda para todos.</div><div class="si"><b>Así sí</b>Para restaurantes y bares que visten equipos de 5 personas o más.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Ver catálogo (sin precios).</div><div class="si"><b>Así sí</b>Precios a la vista, talles con tabla, 3 cuotas y cuándo llega.</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>«Cualquier duda, escribinos» sin decir a dónde.</div><div class="si"><b>Así sí</b>Burbuja de chat fija + «Te contestamos en el día».</div></div></details><details><summary>Restaurante o cafetería</summary><div class="q"><div class="qn">¿Qué hacés?</div><div class="no"><b>Así no</b>Una experiencia única.</div><div class="si"><b>Así sí</b>Pastas caseras en barrio Güemes. Abierto de martes a domingo.</div></div><div class="q"><div class="qn">¿Es para mí?</div><div class="no"><b>Así no</b>Para los amantes del buen comer.</div><div class="si"><b>Así sí</b>Para cenar de a dos o festejar con hasta 12 personas.</div></div><div class="q"><div class="qn">¿Cómo se compra?</div><div class="no"><b>Así no</b>Carta en un PDF que no carga.</div><div class="si"><b>Así sí</b>Carta con precios en la misma página + «Reservá tu mesa».</div></div><div class="q"><div class="qn">¿Cómo te escribo?</div><div class="no"><b>Así no</b>Solo un teléfono fijo.</div><div class="si"><b>Así sí</b>Botón «Reservar» + cómo llegar + horarios de hoy.</div></div></details>
+
+<h2>La frase de arriba, <span>para completar</span></h2>
+<p>Es lo primero que se ve, antes de bajar. Contesta las dos primeras preguntas de una. Completá los tres campos:</p>
+<div class="fr">
+<label>Qué hacés (con un verbo)<input id="a" placeholder="Instalamos aires acondicionados"></label>
+<label>Para quién<input id="b" placeholder="para casas y departamentos"></label>
+<label>Dónde o cómo<input id="c" placeholder="de Córdoba capital"></label>
+</div>
+<div class="out" id="o"></div>
+<button class="btn" id="cp">Copiar la frase</button>
+<p style="margin-top:18px">Tres reglas: <b>empieza con un verbo</b> (instalamos, enseñamos, llevamos), <b>no usa adjetivos</b> (integral, único, de calidad) y <b>la entiende alguien de otro rubro</b>.</p>
+
+<h2>La hoja <span>para anotar</span></h2>
+<p>Tildá lo que cada persona supo contestar después de mirar 5 segundos.</p>
+<table><tr><th>Quién</th><th>¿Qué hacés?</th><th>¿Es para mí?</th><th>¿Cómo se compra?</th><th>¿Cómo te escribo?</th></tr><tr><td><input class="nm" placeholder="Persona 1"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr><tr><td><input class="nm" placeholder="Persona 2"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr><tr><td><input class="nm" placeholder="Persona 3"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr></table>
+<div class="res" id="r"></div>
+<button class="btn" onclick="print()">Imprimir la hoja</button>
+
+<div class="cta"><h2>¿La hacemos juntos?</h2><p>En una llamada de 30 minutos miramos tu web con la prueba y te decimos qué cambiaríamos primero.</p><a href="https://calendar.app.google/PRsR7PGPaVDokrSQ8">Agendar una llamada</a></div>
+<footer>Hecho por <a href="https://www.instagram.com/somosnewaves/">@somosnewaves</a> · Los negocios de los ejemplos son inventados.</footer>
+</div>
+<script>
+var a=document.getElementById('a'),b=document.getElementById('b'),c=document.getElementById('c'),o=document.getElementById('o');
+function f(){var t=[a.value||a.placeholder,b.value||b.placeholder,c.value||c.placeholder].join(' ').replace(/\s+/g,' ').trim();o.textContent=t.charAt(0).toUpperCase()+t.slice(1)+'.';}
+[a,b,c].forEach(function(e){e.addEventListener('input',f)});f();
+document.getElementById('cp').onclick=function(){var x=this;navigator.clipboard&&navigator.clipboard.writeText(o.textContent).then(function(){x.textContent='Copiada';setTimeout(function(){x.textContent='Copiar la frase'},1500)})};
+var P=['¿Qué hacés?', '¿Es para mí?', '¿Cómo se compra?', '¿Cómo te escribo?'],cb=[].slice.call(document.querySelectorAll('table input[type=checkbox]')),r=document.getElementById('r');
+function g(){if(!cb.some(function(x){return x.checked})){r.textContent='';return}var m=[];for(var k=0;k<4;k++){var n=0;for(var j=0;j<3;j++)if(cb[j*4+k].checked)n++;if(n<2)m.push(P[k])}r.textContent=m.length?'Para arreglar primero: '+m.join(' · '):'Las 4 se entienden. Tu web pasa la prueba.'}
+cb.forEach(function(x){x.addEventListener('change',g)});
+</script></body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:S;font-weight:700;font-style:normal;src:url(fuentes/space-grotesk-latin-700-normal.woff2)}@font-face{font-family:N;font-weight:500;font-style:italic;src:url(fuentes/newsreader-latin-500-italic.woff2)}@font-face{font-family:M;font-weight:700;font-style:normal;src:url(fuentes/space-mono-latin-700-normal.woff2)}@font-face{font-family:C;font-weight:700;font-style:normal;src:url(fuentes/caveat-latin-700-normal.woff2)}@font-face{font-family:F;font-weight:500;font-style:normal;src:url(fuentes/figtree-latin-500-normal.woff2)}@font-face{font-family:F;font-weight:800;font-style:normal;src:url(fuentes/figtree-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:radial-gradient(110% 80% at 50% 40%,#1D1D1F 0%,#111112 60%,#0A0A0B 100%);color:#F5F3EE;font-family:S;font-weight:700;position:relative}
+.g{position:absolute;inset:0;opacity:.16;mix-blend-mode:screen;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");z-index:50}
+.top{position:absolute;top:58px;left:72px;right:72px;display:flex;justify-content:space-between;font-family:M;font-size:22px;letter-spacing:.04em;color:#8C8A85;text-transform:uppercase}
+.pie{position:absolute;bottom:54px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;font-family:M;font-size:23px;color:#8C8A85}
+.tag{position:absolute;left:72px;top:132px;font-family:N;font-style:italic;font-weight:500;font-size:44px;color:#F5F3EE;display:flex;align-items:center;gap:18px}
+.tag i{width:22px;height:22px;background:#FFD400;display:block;box-shadow:0 0 24px rgba(255,212,0,.8)}
+h1{position:absolute;left:72px;right:60px;letter-spacing:-.045em;line-height:.95}
+.y{color:#FFD400}
+.fin{position:absolute;left:72px;right:60px;font-family:N;font-style:italic;font-weight:500;font-size:50px;line-height:1.1;color:#F5F3EE}
+.fin b{display:block;font-family:S;font-style:normal;font-weight:700;font-size:62px;letter-spacing:-.03em;color:#FFD400;text-transform:uppercase;margin-top:10px;line-height:1}
+/* polaroid */
+.pol{position:absolute;background:#F3F1EA;padding:20px 20px 0;box-shadow:0 30px 60px rgba(0,0,0,.6),0 2px 0 rgba(255,255,255,.5) inset}
+.ph{position:relative;overflow:hidden;background:#D9D9D9;filter:grayscale(1) contrast(1.12)}
+.ph:after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.5;mix-blend-mode:multiply}
+.ph:before{content:"";position:absolute;inset:0;background:radial-gradient(90% 90% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.34) 100%);z-index:3}
+.cap{font-family:C;font-weight:700;color:#1A1A1A;line-height:.98;display:flex;flex-direction:column;justify-content:center;padding:0 6px}
+.cap small{font-size:.74em;color:#55524C;display:block;margin-top:2px}
+.tape{position:absolute;font-family:M;font-size:26px;letter-spacing:.08em;padding:8px 20px;z-index:6;white-space:nowrap}
+.tape.si{background:#FFD400;color:#111;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.tape.no{background:#111112;color:#F5F3EE;border:2.5px solid #F5F3EE}
+/* web de ejemplo dentro de la foto (em) */
+.web{position:absolute;inset:0;background:#EFEFEF;font-family:F;font-weight:500;color:#1A1A1A;display:flex;flex-direction:column}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.9em 1.1em;background:#fff;font-weight:800;font-size:.92em}
+.nav span{display:flex;align-items:center;gap:.45em}.nav span:before{content:"";width:1.1em;height:1.1em;border-radius:50%;background:#1A1A1A}
+.nav u{width:1.5em;height:.95em;border-top:.17em solid #1A1A1A;border-bottom:.17em solid #1A1A1A;position:relative}.nav u:after{content:"";position:absolute;left:0;right:0;top:.22em;border-top:.17em solid #1A1A1A}
+.hero{height:7.2em;background:linear-gradient(160deg,#B9B9B9,#7D7D7D 55%,#9B9B9B);position:relative;overflow:hidden;flex:none}
+.hero:before{content:"";position:absolute;right:2em;top:1.2em;width:3em;height:3em;border-radius:50%;background:#E3E3E3}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-2.6em;height:5em;border-radius:50%;background:#5E5E5E}
+.bd{padding:1.05em 1.1em;display:flex;flex-direction:column;gap:.6em;flex:1}
+.hl{font-weight:800;font-size:1.72em;line-height:1.02;letter-spacing:-.03em}
+.sub{font-size:1.02em;line-height:1.2;color:#4D4D4D}
+.btn{align-self:flex-start;background:#1A1A1A;color:#fff;font-weight:800;font-size:1em;padding:.6em 1.1em;border-radius:2em}
+.btn.big{align-self:stretch;text-align:center;font-size:1.25em;padding:.75em .6em}
+.fld{height:1.75em;border:.09em solid #9A9A9A;border-radius:.3em;background:#fff;font-size:.82em;color:#8A8A8A;display:flex;align-items:center;padding:0 .6em}
+.st{display:flex;gap:.6em;align-items:center;font-weight:800;font-size:1.18em;line-height:1.05}
+.st b{flex:none;width:1.55em;height:1.55em;border-radius:50%;background:#1A1A1A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9em}
+.ej{position:absolute;font-family:M;font-size:19px;color:#77756F;letter-spacing:.03em}
+</style></head><body>
+<div class="top"><span>03 / 08</span><span>la prueba de los 5 segundos</span></div>
+
+<div class="tag"><i></i>Pregunta 1 de 4</div>
+<h1 style="top:204px;font-size:148px;white-space:nowrap">¿Qué hacés?</h1>
+<div class="pol " style="left:54px;top:420px;width:478px;transform:rotate(-4deg)">
+<div class="ph" style="height:440px"><div class="web" style="font-size:23.5px"><div class="nav"><span>Clima Roca</span><u></u></div><div class="hero"></div><div class="bd"><div class="hl">Bienvenidos</div><div class="sub">Soluciones integrales a tu medida.</div><div class="btn">Conocé más</div></div></div></div><svg width="438" height="440" viewBox="0 0 438 440" style="position:absolute;left:20px;top:20px;z-index:5" fill="none" stroke="#111" stroke-width="8" opacity=".9" stroke-linecap="round"><path d="M61.32000000000001 52.8 C175.20000000000002 176.0 262.8 272.8 381.06 396.0" /><path d="M385.44 44.0 C271.56 167.2 157.68 290.40000000000003 52.559999999999995 396.0" /></svg><div class="tape no" style="left:-16px;top:-22px;transform:rotate(-3deg)">ASÍ NO</div>
+<div class="cap" style="height:112px;font-size:47px"><span>“¿y esto qué vende?”</span></div></div>
+<div class="pol " style="left:548px;top:470px;width:478px;transform:rotate(3.5deg)">
+<div class="ph" style="height:440px"><div class="web" style="font-size:23.5px"><div class="nav"><span>Clima Roca</span><u></u></div><div class="hero" style="height:4.6em"></div><div class="bd"><div class="hl">Instalamos aires acondicionados en Córdoba.</div><div class="btn">Pedir presupuesto</div></div></div></div><div class="tape si" style="right:-14px;top:-22px;transform:rotate(4deg)">ASÍ SÍ</div>
+<div class="cap" style="height:112px;font-size:47px"><span>“ah, aires. Listo.”</span></div></div>
+<div class="fin" style="top:1098px">Si hay que pensarlo,<b>no está claro.</b></div>
+<div class="ej" style="right:72px;top:132px;line-height:56px">web de ejemplo</div>
+
+<div class="pie"><span>@somosnewaves</span><span>deslizá →</span></div><div class="g"></div></body></html>
