@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:B;font-weight:800;font-style:normal;src:url(fuentes/barlow-condensed-latin-800-normal.woff2)}@font-face{font-family:B;font-weight:600;font-style:normal;src:url(fuentes/barlow-condensed-latin-600-normal.woff2)}@font-face{font-family:S;font-weight:500;font-style:italic;src:url(fuentes/bodoni-moda-latin-500-italic.woff2)}@font-face{font-family:C;font-weight:700;font-style:normal;src:url(fuentes/caveat-latin-700-normal.woff2)}@font-face{font-family:F;font-weight:500;font-style:normal;src:url(fuentes/figtree-latin-500-normal.woff2)}@font-face{font-family:F;font-weight:800;font-style:normal;src:url(fuentes/figtree-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:linear-gradient(170deg,#EDE7FC 0%,#E6DEFA 45%,#D9CEF5 100%);color:#23124D;font-family:B;font-weight:800;position:relative}
+.g{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");z-index:50}
+.top{position:absolute;top:54px;left:64px;right:64px;display:flex;justify-content:space-between;font-family:F;font-weight:800;font-size:20px;letter-spacing:.14em;text-transform:uppercase;border-bottom:3px solid #23124D;padding-bottom:16px}
+.pie{position:absolute;bottom:46px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;font-family:F;font-weight:800;font-size:22px;letter-spacing:.04em;color:#23124D}
+.pie span:last-child{opacity:.6}
+h1{position:absolute;left:64px;right:56px;font-family:B;font-weight:800;text-transform:uppercase;line-height:.86;letter-spacing:-.012em}
+.r{color:#F0432E}
+.it{position:absolute;left:64px;right:64px;font-family:S;font-style:italic;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+.ej{position:absolute;font-family:F;font-weight:500;font-size:19px;color:#6B5E94;letter-spacing:.02em}
+.hand{position:absolute;font-family:C;font-weight:700;color:#F0432E;line-height:.95}
+/* ficha (em) */
+.fi{position:absolute;background:#fff;border-radius:1.5em;box-shadow:0 1.6em 3em rgba(35,18,77,.26),0 0 0 .1em rgba(35,18,77,.08);font-family:F;font-weight:500;color:#1D1D24;overflow:hidden}
+.fi .ph{height:8.6em;display:flex;gap:.3em;background:#fff}
+.fi .ph>div{flex:1;position:relative;overflow:hidden}
+.fi .nof{flex:1;background:repeating-linear-gradient(135deg,#ECECF0 0 1.1em,#E2E2E8 1.1em 2.2em);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4em;color:#8B8B97;font-weight:800;font-size:1em}
+.fi .bd{padding:1.05em 1.25em 1.3em;display:flex;flex-direction:column;gap:.62em}
+.fi .nm{font-weight:800;font-size:1.72em;letter-spacing:-.025em;line-height:1}
+.fi .st{display:flex;align-items:center;gap:.4em;font-size:1.06em;color:#55555F}
+.fi .st b{color:#E8A400;letter-spacing:.06em;font-size:1.08em}
+.fi .es{font-size:1.16em;font-weight:800}
+.fi .es i{font-style:normal;font-weight:500;color:#55555F}
+.fi .rv{background:#F3F2F7;border-radius:.9em;padding:.75em .9em;font-size:1em;line-height:1.22;display:flex;flex-direction:column;gap:.4em}
+.fi .rv small{font-size:.86em;color:#8B8B97;font-weight:800}
+.fi .rv .re{border-left:.22em solid #1B8A4B;padding-left:.6em;font-weight:800;color:#1D1D24}
+.fi .bt{display:flex;gap:.5em}
+.fi .bt span{flex:1;text-align:center;font-weight:800;font-size:1em;padding:.62em .3em;border-radius:2em;border:.11em solid #C9C9D3;color:#55555F}
+.fi .bt span.on{background:#23124D;border-color:#23124D;color:#fff}
+.letra{position:absolute;width:104px;height:104px;border-radius:50%;background:#23124D;color:#fff;font-family:B;font-weight:800;font-size:78px;display:flex;align-items:center;justify-content:center;z-index:5;box-shadow:0 10px 22px rgba(35,18,77,.35)}
+
+.bus{position:absolute;left:64px;right:64px;top:572px;height:128px;background:#fff;border-radius:64px;border:5px solid #23124D;box-shadow:0 14px 30px rgba(35,18,77,.2);display:flex;align-items:center;gap:24px;padding:0 40px;font-family:F;font-weight:500;font-size:50px;color:#1D1D24}
+.bus i{width:5px;height:60px;background:#F0432E;margin-left:-12px}
+.pasos{position:absolute;left:64px;right:64px;top:884px;display:flex;flex-direction:column;gap:22px;font-family:F;font-weight:800;font-size:40px;letter-spacing:-.015em}
+.pasos div{display:flex;align-items:center;gap:22px}
+.pasos b{flex:none;width:60px;height:60px;border-radius:50%;background:#23124D;color:#fff;font-family:B;font-size:42px;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div class="top"><span>newaves</span><span>N.º 11 · La ficha</span><span>7 dic 2026</span></div>
+
+<h1 style="top:128px;font-size:186px;white-space:nowrap">Ahora<br><span class="r">buscate</span> vos.</h1>
+<div class="bus"><svg width="54" height="54" viewBox="0 0 48 48" fill="none" stroke="#23124D" stroke-width="5" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M30 30l13 13"/></svg><span>tu rubro + tu barrio</span><i></i></div>
+<div class="hand" style="left:124px;top:752px;font-size:59px;width:900px;white-space:nowrap">como te buscaría alguien que no te conoce</div>
+<svg style="position:absolute;left:64px;top:716px;transform:rotate(0deg);z-index:8" width="60" height="80" viewBox="0 0 60 80" fill="none" stroke="#F0432E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 70C20 60 10 40 16 10"/><path d="M4 26L16 10l14 14"/></svg>
+<div class="pasos"><div><b>1</b><span>Desde el celu, en Google.</span></div><div><b>2</b><span>Mirá tu ficha como si fueras cliente.</span></div><div><b>3</b><span>¿Horario, fotos y respuestas están al día?</span></div></div>
+<div class="it" style="top:1140px;font-size:46px">Se arregla desde tu<br>Perfil de Empresa de Google.</div>
+
+<div class="pie"><span>@somosnewaves</span><span>05 / 06 · deslizá →</span></div><div class="g"></div></body></html>
