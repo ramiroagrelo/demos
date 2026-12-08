@@ -1,0 +1,65 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:Figtree;font-weight:500;src:url(../../plantilla/fonts/figtree-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:700;src:url(../../plantilla/fonts/figtree-latin-700-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:800;src:url(../../plantilla/fonts/figtree-latin-800-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(../../plantilla/fonts/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Shantell;font-weight:800;src:url(fuentes/shantell-sans-latin-800-normal.woff2)}
+@font-face{font-family:Shantell;font-weight:700;src:url(fuentes/shantell-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;overflow:hidden}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FBFAF4;color:#17151A;font-family:Figtree;font-weight:500;
+ background-image:linear-gradient(#8FA9CF38 2px,transparent 2px),linear-gradient(90deg,#8FA9CF38 2px,transparent 2px);background-size:45px 45px;background-position:-1px 22px}
+.top{position:absolute;left:64px;right:64px;top:50px;display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:700;color:#8B8794}
+.top b{font-family:Caveat;font-size:42px;color:#17151A;line-height:.8}
+.foot{position:absolute;left:64px;right:64px;bottom:46px;display:flex;justify-content:space-between;align-items:flex-end;font-size:26px;color:#8B8794;font-weight:700}
+.foot .go{font-family:Caveat;font-size:46px;color:#FF2D78;line-height:.8}
+.abs{position:absolute}
+h1{font-family:Shantell;font-weight:800;line-height:1;letter-spacing:-2px}
+.hand{font-family:Caveat;font-weight:700;color:#FF2D78;line-height:.95}
+.sub{font-size:40px;line-height:1.22;font-weight:700}
+.ej{font-size:21px;color:#8B8794;letter-spacing:1.5px;font-weight:700}
+.pill{display:inline-block;background:#17151A;color:#fff;font-weight:800;font-size:27px;letter-spacing:3px;padding:11px 22px;border-radius:40px}
+mark{background:linear-gradient(transparent 14%,#FFC53D 14%,#FFC53D 92%,transparent 92%);color:inherit;padding:0 8px;margin:0 -8px;border-radius:4px}
+svg.d{position:absolute;overflow:visible;fill:none;stroke:#FF2D78;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.st{position:absolute;border:5px solid #17151A;box-shadow:12px 12px 0 #17151A;overflow:hidden;color:#fff}
+.st .bars{position:absolute;display:flex}
+.st .bars i{flex:1;background:#ffffff66;border-radius:9px;overflow:hidden;position:relative}
+.st .bars i.f{background:#fff}
+.st .who{position:absolute;display:flex;align-items:center;font-weight:700}
+.st .who u{display:block;border-radius:50%;background:#fff;border:3px solid #17151A}
+.st .who span{opacity:.75;font-weight:500}
+.st .c{position:absolute;left:0;right:0;font-weight:800;text-align:center;letter-spacing:-1px;line-height:1.08}
+.stk{position:absolute;background:#fff;color:#17151A;border-radius:22px;text-align:center;font-weight:800;box-shadow:0 6px 0 #00000030}
+
+.m .g{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-family:Shantell;font-weight:800;font-size:120px;line-height:1}
+.m .g s{text-decoration-thickness:6px}
+.m .pic{position:absolute;left:38px;top:108px;width:96px}
+.m .bars i:after{content:"";position:absolute;inset:0;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+.m .bars i:nth-child(-n+0):after{transform:none}
+@keyframes fill{to{transform:scaleX(1)}}
+.m .bars i:after{animation:fill .8s linear both;animation-play-state:paused}
+.m1 .bars i:nth-child(1):after,.m2 .bars i:nth-child(2):after,.m3 .bars i:nth-child(3):after,.m4 .bars i:nth-child(4):after,.m5 .bars i:nth-child(5):after{animation-play-state:running}
+.m2 .bars i:nth-child(-n+1),.m3 .bars i:nth-child(-n+2),.m4 .bars i:nth-child(-n+3),.m5 .bars i:nth-child(-n+4){background:#fff}
+.m1 .bars i:nth-child(1):after{animation-delay:0.50s}.m1{animation:pop1 .5s 0.50s both}@keyframes pop1{40%{transform:rotate(-2deg) scale(1.09)}}.m2 .bars i:nth-child(2):after{animation-delay:1.35s}.m2{animation:pop2 .5s 1.35s both}@keyframes pop2{40%{transform:rotate(1.5deg) scale(1.09)}}.m3 .bars i:nth-child(3):after{animation-delay:2.20s}.m3{animation:pop3 .5s 2.20s both}@keyframes pop3{40%{transform:rotate(-1deg) scale(1.09)}}.m4 .bars i:nth-child(4):after{animation-delay:3.05s}.m4{animation:pop4 .5s 3.05s both}@keyframes pop4{40%{transform:rotate(2deg) scale(1.09)}}.m5 .bars i:nth-child(5):after{animation-delay:3.90s}.m5{animation:pop5 .5s 3.90s both}@keyframes pop5{40%{transform:rotate(-1.5deg) scale(1.09)}}
+.lab{text-align:center;font-family:Caveat;font-weight:700;font-size:44px;line-height:1;white-space:nowrap}
+.lab b{display:inline-block;font-family:Figtree;font-weight:800;font-size:22px;background:#17151A;color:#fff;width:34px;height:34px;line-height:34px;border-radius:50%;margin-right:6px;position:relative;top:-6px}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.circ path{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .7s 4.9s ease-out both}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.nota{animation:fi .4s 5.5s both}.fl{animation:fi .4s 5.7s both}
+</style><body><div class="s">
+<div class="top"><b>historias que venden</b><span>1 / 9</span></div>
+<h1 class="abs" style="left:60px;top:128px;font-size:150px;letter-spacing:-4px">5 historias<br>seguidas.</h1>
+<div class="hand abs" style="left:64px;top:452px;font-size:168px;transform:rotate(-3deg)">La quinta vende.</div>
+<div class="st m m1" style="left:64px;top:660px;width:176px;height:313px;border-radius:13px;background:#FFB020;transform:rotate(-2deg);">
+<div class="bars" style="left:8px;right:8px;top:8px;height:6px;gap:3px"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="g">?</div></div><div class="abs lab" style="left:55px;top:1000px;width:194px"><b>1</b>frená</div><div class="st m m2" style="left:258px;top:660px;width:176px;height:313px;border-radius:13px;background:#2A2630;transform:rotate(1.5deg);">
+<div class="bars" style="left:8px;right:8px;top:8px;height:6px;gap:3px"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="g" style="font-size:50px">“vos”</div></div><div class="abs lab" style="left:249px;top:1000px;width:194px"><b>2</b>nombrá</div><div class="st m m3" style="left:452px;top:660px;width:176px;height:313px;border-radius:13px;background:#3BA7A0;transform:rotate(-1deg);">
+<div class="bars" style="left:8px;right:8px;top:8px;height:6px;gap:3px"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><svg class="pic" viewBox="0 0 100 80"><rect x="6" y="6" width="88" height="68" rx="10" fill="none" stroke="#fff" stroke-width="7"/><circle cx="34" cy="30" r="8" fill="#fff"/><path d="M12 68 L40 44 L56 58 L70 46 L90 66" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div class="abs lab" style="left:443px;top:1000px;width:194px"><b>3</b>mostrá</div><div class="st m m4" style="left:646px;top:660px;width:176px;height:313px;border-radius:13px;background:#7A5CFF;transform:rotate(2deg);">
+<div class="bars" style="left:8px;right:8px;top:8px;height:6px;gap:3px"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="g" style="font-size:40px"><s>“pero…”</s></div></div><div class="abs lab" style="left:637px;top:1000px;width:194px"><b>4</b>destrabá</div><div class="st m m5" style="left:840px;top:660px;width:176px;height:313px;border-radius:13px;background:#FF2D78;transform:rotate(-1.5deg);">
+<div class="bars" style="left:8px;right:8px;top:8px;height:6px;gap:3px"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="g">$</div></div><div class="abs lab" style="left:831px;top:1000px;width:194px"><b>5</b>vendé</div>
+<svg class="d circ" style="left:812px;top:626px" width="236" height="450" viewBox="0 0 236 450"><path pathLength="1" d="M120 14 C40 10 12 80 14 220 C16 360 50 436 124 434 C200 432 224 350 222 216 C220 90 190 22 96 18"/></svg>
+<div class="abs" style="left:64px;top:1116px;font-size:44px;font-weight:800;line-height:1.18;letter-spacing:-.5px;width:560px">Las otras 4 no venden nada.<br><mark>Por eso funciona.</mark></div>
+<div class="hand abs nota" style="left:690px;top:1150px;font-size:60px;transform:rotate(-4deg)">acá recién pedís</div>
+<svg class="d fl" style="left:900px;top:1086px;" width="110" height="80" viewBox="0 0 110 80"><path d="M20 70 C40 40 60 26 86 12"/><path d="M58 8 L88 10 L82 40"/></svg>
+
+<div class="foot"><span>@somosnewaves</span><span class="go">deslizá →</span></div></div></body></html>
